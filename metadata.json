@@ -1,0 +1,6 @@
+{
+  "name": "Still Waters Cleaning Services",
+  "description": "Professional residential and commercial cleaning services in Florida - Still Waters Cleaning Services, LLC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
